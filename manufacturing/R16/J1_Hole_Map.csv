@@ -1,0 +1,6 @@
+Pad,Net,X mm from left,Y mm from top,Finished hole design mm,Land diameter mm
+1,/RF_50R,4.50,8.00,1.50,2.40
+2,/GND,1.96,5.46,1.70,2.50
+2,/GND,1.96,10.54,1.70,2.50
+2,/GND,7.04,5.46,1.70,2.50
+2,/GND,7.04,10.54,1.70,2.50

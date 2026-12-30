@@ -1,0 +1,173 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Io田んぼ: Build",
+      "type": "process",
+      "command": "python3",
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "${workspaceFolder}/tools/build.py",
+          "build"
+        ]
+      },
+      "args": [
+        "${workspaceFolder}/tools/build.py",
+        "build"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": "$gcc",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Io田んぼ: Flash",
+      "type": "process",
+      "command": "python3",
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "${workspaceFolder}/tools/build.py",
+          "flash"
+        ]
+      },
+      "args": [
+        "${workspaceFolder}/tools/build.py",
+        "flash"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": "$gcc",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Io田んぼ: Bench build + flash",
+      "type": "process",
+      "command": "python3",
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "${workspaceFolder}/tools/build.py",
+          "flash",
+          "--profile",
+          "bench"
+        ]
+      },
+      "args": [
+        "${workspaceFolder}/tools/build.py",
+        "flash",
+        "--profile",
+        "bench"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": "$gcc",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Io田んぼ: First setup + flash",
+      "type": "process",
+      "command": "python3",
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "${workspaceFolder}/tools/build.py",
+          "flash",
+          "--profile",
+          "commission"
+        ]
+      },
+      "args": [
+        "${workspaceFolder}/tools/build.py",
+        "flash",
+        "--profile",
+        "commission"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": "$gcc",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Io田んぼ: Clean",
+      "type": "process",
+      "command": "python3",
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "${workspaceFolder}/tools/build.py",
+          "clean"
+        ]
+      },
+      "args": [
+        "${workspaceFolder}/tools/build.py",
+        "clean"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": "$gcc",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Io田んぼ: Probe",
+      "type": "process",
+      "command": "python3",
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "${workspaceFolder}/tools/build.py",
+          "probe"
+        ]
+      },
+      "args": [
+        "${workspaceFolder}/tools/build.py",
+        "probe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": "$gcc",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    }
+  ]
+}

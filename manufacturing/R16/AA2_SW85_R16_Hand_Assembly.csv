@@ -1,0 +1,7 @@
+Designator,Quantity per PCB,Part,Footprint,Note
+J2,1,S7B-XH-A(LF)(SN),JST_XH_S7B-XH-A_1x07_P2.50mm_Horizontal,Side entry; C157916; pin 1 H-SIG; XHP-7 mating housing; unplug toward board bottom edge; pin 7 GPIO_EXT (PB2 via 1k)
+J6,1,PH2.54-01-02PZD or equivalent,PinHeader_1x02_P2.54mm_Vertical,1x2 male 2.54 mm; shunt only during programming
+U3,1,E220-900T22S(JP)R2,E220_900T22S_JP_R2,"Bare module, Marutsu purchase; low-voltage mode required"
+BT1,1,AA x2 leaded battery box,Battery_Wire_2P_5.08mm,"Red positive, black negative; external box and two solder holes"
+J1,1,S-037-19.4,SMA_Cosmtec_S-037-19.4_Akizuki_117575,Akizuki 117575; horizontal SMA female; manual solder; https://akizukidenshi.com/catalog/g/g117575/
+R20,0 or 1,1% axial resistor selected for timer period,R_Timer_Axial_P7.62mm_D0.9mm_Vertical_Row,OPTIONAL ONLY; fit after both R1 and R2 are removed or excluded from PCBA; do not power on without a valid delay resistor

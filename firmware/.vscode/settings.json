@@ -1,0 +1,36 @@
+{
+  "VsCodeTaskButtons.showCounter": false,
+  "VsCodeTaskButtons.tasks": [
+    {
+      "label": "$(tools) Build",
+      "task": "Io田んぼ: Build"
+    },
+    {
+      "label": "$(arrow-down) Flash",
+      "task": "Io田んぼ: Flash"
+    },
+    {
+      "label": "$(beaker) Bench",
+      "task": "Io田んぼ: Bench build + flash"
+    },
+    {
+      "label": "$(gear) First setup",
+      "task": "Io田んぼ: First setup + flash"
+    },
+    {
+      "label": "$(trash) Clean",
+      "task": "Io田んぼ: Clean"
+    }
+  ],
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/Build/release/compile_commands.json",
+  "C_Cpp.default.defines": [
+    "PY32F002Ax5",
+    "USE_HAL_DRIVER"
+  ],
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/User",
+    "${workspaceFolder}/Libraries/PY32F0xx_HAL_Driver/Inc",
+    "${workspaceFolder}/Libraries/CMSIS/Device/PY32F0xx/Include",
+    "${workspaceFolder}/Libraries/CMSIS/Core/Include"
+  ]
+}

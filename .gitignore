@@ -1,0 +1,13 @@
+# Generated build output and local editor state
+**/Build/
+**/__pycache__/
+*.pyc
+*.kicad_prl
+*.lck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+**/*-backups/
+.DS_Store
+Thumbs.db
+.env
+.env.*

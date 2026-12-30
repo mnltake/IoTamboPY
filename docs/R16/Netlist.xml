@@ -1,0 +1,1701 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/workspace/scratch/1eb3cacb4c46/AA2_SW85_R16_led/AA2_SW85_R16.kicad_sch</source>
+    <date>2026-12-19T16:40:42</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>AA2 SW-85S - 2-layer / user LED prototype</title>
+        <company>PROTOTYPE - verify mechanics and RF</company>
+        <rev>R16</rev>
+        <date>2026-12-19</date>
+        <source>AA2_SW85_R16.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="BT1">
+      <value>AA x2 / wired</value>
+      <footprint>AA2_R4:Battery_Wire_2P_5.08mm</footprint>
+      <fields>
+        <field name="Footprint">AA2_R4:Battery_Wire_2P_5.08mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="BAT2" description=""/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca7552fd-45fe-403c-91f7-5a33cb76307f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="C" description=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>18bb1193-bfe0-4ce6-a849-38969876427e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>47nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C1622</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="C" description=""/>
+      <property name="LCSC" value="C1622"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce38ead8-2ff4-4fd6-be31-f836d80482ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C57112</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="C" description=""/>
+      <property name="LCSC" value="C57112"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>176638c1-3f38-4315-975a-b6c5d86c13cd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>10nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C57112</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="C" description=""/>
+      <property name="LCSC" value="C57112"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34a35edd-e1c9-4afb-865e-9b7e5f07ba18</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="C" description=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4308bba0-76e9-4f37-970f-3dbe1af3967d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="C" description=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b356f70e-3594-41ca-bba8-1395551258c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="C" description=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c3133fff-8858-42a9-af88-73bd5677d98d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>47uF 10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="LCSC">C96123</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="C" description=""/>
+      <property name="LCSC" value="C96123"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>600a9dee-b61d-41e0-995c-79f2510c19bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C14663</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="C" description=""/>
+      <property name="LCSC" value="C14663"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d5cdb66-96c5-4999-b9ee-054be89feb04</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>PESD3V3L1BA</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="LCSC">C2827682</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="TVS" description=""/>
+      <property name="LCSC" value="C2827682"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>927b21c0-092a-4561-bd2c-3cfe8107f02d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>PESD3V3L1BA</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <fields>
+        <field name="LCSC">C2827682</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="TVS" description=""/>
+      <property name="LCSC" value="C2827682"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c8f26a48-b79a-4f30-a73d-0a6c31a193c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>KT-0603R</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C2286</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="LED_RED" description=""/>
+      <property name="LCSC" value="C2286"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d0f93aaf-1fa6-4995-949d-6403c7af3e15</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>S-037-19.4</value>
+      <footprint>AA2_R4:SMA_Cosmtec_S-037-19.4_Akizuki_117575</footprint>
+      <datasheet>https://akizukidenshi.com/goodsaffix/S-037-19.4_20230707.pdf</datasheet>
+      <fields>
+        <field name="Footprint">AA2_R4:SMA_Cosmtec_S-037-19.4_Akizuki_117575</field>
+        <field name="Datasheet">https://akizukidenshi.com/goodsaffix/S-037-19.4_20230707.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="SMA" description=""/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a2003f9-6d8f-4d02-a961-2b799c9fac92</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>S7B-XH-A(LF)(SN)</value>
+      <footprint>Connector_JST:JST_XH_S7B-XH-A_1x07_P2.50mm_Horizontal</footprint>
+      <fields>
+        <field name="LCSC">C157916</field>
+        <field name="Footprint">Connector_JST:JST_XH_S7B-XH-A_1x07_P2.50mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="XH7" description=""/>
+      <property name="LCSC" value="C157916"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>508261b2-0e07-4db8-9af9-d8c324b70282</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>WCH-LinkE 2x5 DIRECT PTH</value>
+      <footprint>AA2_R4:WCH_LinkE_2x05_P2.54mm_Staggered_PTH</footprint>
+      <fields>
+        <field name="Footprint">AA2_R4:WCH_LinkE_2x05_P2.54mm_Staggered_PTH</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="LINK_E10" description=""/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d26cb7e-ae73-47e5-94d2-e6406a96bc28</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>SERVICE ONLY</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="LCSC">C7501580</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="JUMPER2" description=""/>
+      <property name="LCSC" value="C7501580"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5da26bed-c3f5-4e05-8994-4ed165e6c153</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>HL2305</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="LCSC">C28646261</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="PMOS" description=""/>
+      <property name="LCSC" value="C28646261"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb1911ce-53e6-49d9-9659-e6f559ee7daa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>HL2305</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="LCSC">C28646261</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="PMOS" description=""/>
+      <property name="LCSC" value="C28646261"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d8ea602-b06b-4641-ba31-c1599f304e43</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>200k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C25811</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C25811"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10fbfaa5-4c15-42ee-8947-16017999f8e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>330k 1%</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C23137</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C23137"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c4777930-7b57-4ab9-b7d4-32af411c01ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C25819</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C25819"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>894a7e88-f6bd-429f-b7dd-1627b95ee07a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C22935</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C22935"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9730fea8-08e4-48ce-8ca4-5fc049e1dd03</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C25803</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C25803"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a73232a-fc6a-42b6-a504-38d5175cdbf3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C21190</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C21190"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f3c060e9-850e-46e5-8ebe-ff948f196e39</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C25803</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C25803"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f935410-7a39-480d-a945-ef87a953653f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C25804</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C25804"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f795be3e-ff53-4db8-9d31-09d721c6c217</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C21190</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C21190"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe7dafc5-c28e-4134-abbe-1a91f02be78c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C25804</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C25804"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7820f50c-7b93-4805-a378-245bac807c45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C21190</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C21190"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70b2d846-892d-49a4-95ca-e0b060483787</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C21190</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C21190"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05351678-294c-4480-b29a-0466ded9b408</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C22935</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C22935"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8faf3e80-aaf7-489c-b00d-e6c0f35197c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C22935</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C22935"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>970d82f0-9b93-421c-b909-35466381def8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>22k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C31850</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C31850"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a8ccbb7c-2b32-46d6-9d0a-e3c8658b130a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C23162</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C23162"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9a75589-0770-433f-8545-c01c498191df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C23162</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C23162"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>227782d1-e49f-4dde-a13a-901576d94bf8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C25803</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C25803"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1a8c9ae-8a52-44bb-88e5-c264b9bb5020</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C25804</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C25804"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>365e107d-82c8-4fdc-aa96-dd8e3473b929</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>R_EXT (DNP)</value>
+      <footprint>AA2_R4:R_Timer_Axial_P7.62mm_D0.9mm_Vertical_Row</footprint>
+      <fields>
+        <field name="Footprint">AA2_R4:R_Timer_Axial_P7.62mm_D0.9mm_Vertical_Row</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R_TIMER_THT" description=""/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>efe5902f-f9d8-4fe1-85cb-caec9d2d68e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="LCSC">C21190</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="R" description=""/>
+      <property name="LCSC" value="C21190"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89f95bcb-895b-4eb1-8a7f-4684a21e596f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>TS-1187A-B-A-B</value>
+      <footprint>Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</footprint>
+      <fields>
+        <field name="LCSC">C318884</field>
+        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="SW" description=""/>
+      <property name="LCSC" value="C318884"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05e42f01-084d-444e-b995-cbf0ca471500</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>PB3</value>
+      <footprint>AA2_R4:Spare_PTH_PB3</footprint>
+      <fields>
+        <field name="Footprint">AA2_R4:Spare_PTH_PB3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="Spare_PB3" description=""/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6d887a6-6cd0-41a2-b077-11065f5480c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>PA7</value>
+      <footprint>AA2_R4:Spare_PTH_PA7</footprint>
+      <fields>
+        <field name="Footprint">AA2_R4:Spare_PTH_PA7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="Spare_PA7" description=""/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cadfb9d7-e56f-4475-9fff-821373e55e21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>PY32F002AF15P6TU</value>
+      <footprint>Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm</footprint>
+      <fields>
+        <field name="LCSC">C5292059</field>
+        <field name="Footprint">Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="PY32F002A" description=""/>
+      <property name="LCSC" value="C5292059"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3db311d1-6cb8-4c42-88f0-b27f4b2849cd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TPL5110DDCR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="LCSC">C2651358</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="TPL5110" description=""/>
+      <property name="LCSC" value="C2651358"/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7d0f5ce-7f34-4a5e-bc6d-9c8e57505aef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>E220-900T22S(JP)R2</value>
+      <footprint>AA2_R4:E220_900T22S_JP_R2</footprint>
+      <fields>
+        <field name="Footprint">AA2_R4:E220_900T22S_JP_R2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="AA2" part="E220_R2" description=""/>
+      <property name="Sheetname" value="AA2_SW85_R16"/>
+      <property name="Sheetfile" value="AA2_SW85_R16.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70b12042-9eac-4974-9b52-2009708e2984</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="22"/>
+            <pin num="21"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="AA2" part="BAT2">
+      <fields>
+        <field name="Reference">BT</field>
+        <field name="Value">BAT2</field>
+        <field name="Footprint">AA2_R4:Battery_Wire_2P_5.08mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="E220_R2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">E220_R2</field>
+        <field name="Footprint">AA2_R4:E220_900T22S_JP_R2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="AGND" type="power_in"/>
+        <pin num="2" name="AGND" type="power_in"/>
+        <pin num="3" name="AGND" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="M0" type="input"/>
+        <pin num="6" name="M1" type="input"/>
+        <pin num="7" name="RXD" type="input"/>
+        <pin num="8" name="TXD" type="output"/>
+        <pin num="9" name="AUX" type="output"/>
+        <pin num="10" name="VCC" type="passive"/>
+        <pin num="11" name="GND" type="power_in"/>
+        <pin num="12" name="SWDIO" type="passive"/>
+        <pin num="13" name="SWGND" type="passive"/>
+        <pin num="14" name="SWCLK" type="passive"/>
+        <pin num="15" name="VDD_(PS)" type="power_in"/>
+        <pin num="16" name="NC" type="no_connect"/>
+        <pin num="17" name="NC" type="no_connect"/>
+        <pin num="18" name="NC" type="no_connect"/>
+        <pin num="19" name="GND" type="power_in"/>
+        <pin num="20" name="AGND" type="power_in"/>
+        <pin num="21" name="ANT" type="passive"/>
+        <pin num="22" name="AGND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="JUMPER2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JUMPER2</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VBAT" type="passive"/>
+        <pin num="2" name="VSW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="LED_RED">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED_RED</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="LINK_E10">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">LINK_E10</field>
+        <field name="Footprint">AA2_R4:WCH_LinkE_2x05_P2.54mm_Staggered_PTH</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RX" type="passive"/>
+        <pin num="2" name="SWCLK" type="passive"/>
+        <pin num="3" name="TX" type="passive"/>
+        <pin num="4" name="SWDIO" type="passive"/>
+        <pin num="5" name="TDO" type="passive"/>
+        <pin num="6" name="GND" type="passive"/>
+        <pin num="7" name="TDI" type="passive"/>
+        <pin num="8" name="3V3_IN" type="passive"/>
+        <pin num="9" name="NRST" type="passive"/>
+        <pin num="10" name="5V" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="PMOS">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">PMOS</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="PY32F002A">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PY32F002A</field>
+        <field name="Footprint">Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VSS" type="power_in"/>
+        <pin num="2" name="PA13/SWDIO" type="bidirectional"/>
+        <pin num="3" name="PA14/SWCLK" type="input"/>
+        <pin num="4" name="PB3" type="passive"/>
+        <pin num="5" name="PB6/BOOT0" type="input"/>
+        <pin num="6" name="PA6/M1" type="output"/>
+        <pin num="7" name="PA5/M0" type="output"/>
+        <pin num="8" name="PF0/SDA" type="bidirectional"/>
+        <pin num="9" name="PF1/SCL" type="bidirectional"/>
+        <pin num="10" name="PF2/NRST" type="input"/>
+        <pin num="11" name="PA0/ADC0" type="input"/>
+        <pin num="12" name="PA1/ADC1" type="input"/>
+        <pin num="13" name="PA2/USART_TX" type="output"/>
+        <pin num="14" name="PA3/USART_RX" type="input"/>
+        <pin num="15" name="PA4/ADC4" type="input"/>
+        <pin num="16" name="PA7" type="passive"/>
+        <pin num="17" name="PB0/DONE" type="output"/>
+        <pin num="18" name="PB2" type="passive"/>
+        <pin num="19" name="PB1/AUX" type="input"/>
+        <pin num="20" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="R_TIMER_THT">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_TIMER_THT</field>
+        <field name="Footprint">AA2_R4:R_Timer_Axial_P7.62mm_D0.9mm_Vertical_Row</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="SMA">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">SMA</field>
+        <field name="Footprint">AA2_R4:SMA_Cosmtec_S-037-19.4_Akizuki_117575</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RF" type="passive"/>
+        <pin num="2" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="SW">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW</field>
+        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="Spare_PA7">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">PA7</field>
+        <field name="Footprint">AA2_R4:Spare_PTH_PA7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="Spare_PB3">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">PB3</field>
+        <field name="Footprint">AA2_R4:Spare_PTH_PB3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="TPL5110">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPL5110</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="DELAY/M_DRV" type="input"/>
+        <pin num="4" name="DONE" type="input"/>
+        <pin num="5" name="DRV" type="output"/>
+        <pin num="6" name="EN/ONE_SHOT" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="TVS">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">TVS</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AA2" part="XH7">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">XH7</field>
+        <field name="Footprint">Connector_JST:JST_XH_S7B-XH-A_1x07_P2.50mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="H-SIG" type="passive"/>
+        <pin num="2" name="L-SIG" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="VREF" type="passive"/>
+        <pin num="5" name="SDA" type="passive"/>
+        <pin num="6" name="SCL" type="passive"/>
+        <pin num="7" name="GPIO" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="AA2">
+      <uri>${KIPRJMOD}/AA2.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/AUX" class="Default">
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="PB1/AUX_19" pintype="input"/>
+      <node ref="U3" pin="9" pinfunction="AUX_9" pintype="output"/>
+    </net>
+    <net code="2" name="/BAT_DIV" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="/BAT_RAW" class="Default">
+      <node ref="BT1" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="J5" pin="8" pinfunction="3V3_IN_8" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="4" name="/BOOT0" class="Default">
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="PB6/BOOT0_5" pintype="input"/>
+    </net>
+    <net code="5" name="/DELAY" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="DELAY/M_DRV_3" pintype="input"/>
+    </net>
+    <net code="6" name="/DONE_T" class="Default">
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="DONE_4" pintype="input"/>
+    </net>
+    <net code="7" name="/DRV" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="DRV_5" pintype="output"/>
+    </net>
+    <net code="8" name="/GND" class="Default">
+      <node ref="BT1" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="2" pintype="passive"/>
+      <node ref="D2" pin="2" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="SHIELD_2" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="J5" pin="6" pinfunction="GND_6" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VSS_1" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U3" pin="1" pinfunction="AGND_1" pintype="power_in"/>
+      <node ref="U3" pin="11" pinfunction="GND_11" pintype="power_in"/>
+      <node ref="U3" pin="13" pinfunction="SWGND_13" pintype="passive"/>
+      <node ref="U3" pin="19" pinfunction="GND_19" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="AGND_2" pintype="power_in"/>
+      <node ref="U3" pin="20" pinfunction="AGND_20" pintype="power_in"/>
+      <node ref="U3" pin="22" pinfunction="AGND_22" pintype="power_in"/>
+      <node ref="U3" pin="3" pinfunction="AGND_3" pintype="power_in"/>
+      <node ref="U3" pin="4" pinfunction="GND_4" pintype="power_in"/>
+    </net>
+    <net code="9" name="/GPIO_EXT" class="Default">
+      <node ref="J2" pin="7" pinfunction="GPIO_7" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+    </net>
+    <net code="10" name="/GPIO_PB2" class="Default">
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="PB2_18" pintype="passive"/>
+    </net>
+    <net code="11" name="/H_ADC" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="PA0/ADC0_11" pintype="input"/>
+    </net>
+    <net code="12" name="/H_SIG" class="Default">
+      <node ref="D1" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="H-SIG_1" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="13" name="/LED_A" class="Default">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+    </net>
+    <net code="14" name="/L_ADC" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="PA1/ADC1_12" pintype="input"/>
+    </net>
+    <net code="15" name="/L_SIG" class="Default">
+      <node ref="D2" pin="1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="L-SIG_2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="/M0" class="Default">
+      <node ref="U1" pin="7" pinfunction="PA5/M0_7" pintype="output"/>
+      <node ref="U3" pin="5" pinfunction="M0_5" pintype="input"/>
+    </net>
+    <net code="17" name="/M1" class="Default">
+      <node ref="U1" pin="6" pinfunction="PA6/M1_6" pintype="output"/>
+      <node ref="U3" pin="6" pinfunction="M1_6" pintype="input"/>
+    </net>
+    <net code="18" name="/MCU_DONE" class="Default">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="PB0/DONE_17" pintype="output"/>
+    </net>
+    <net code="19" name="/NRST" class="Default">
+      <node ref="J5" pin="9" pinfunction="NRST_9" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="PF2/NRST_10" pintype="input"/>
+    </net>
+    <net code="20" name="/PGATE" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="21" name="/RF_50R" class="Default">
+      <node ref="J1" pin="1" pinfunction="RF_1" pintype="passive"/>
+      <node ref="U3" pin="21" pinfunction="ANT_21" pintype="passive"/>
+    </net>
+    <net code="22" name="/SCL" class="Default">
+      <node ref="J2" pin="6" pinfunction="SCL_6" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="PF1/SCL_9" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="/SDA" class="Default">
+      <node ref="J2" pin="5" pinfunction="SDA_5" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="PF0/SDA_8" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="/SPARE_PA7" class="Default">
+      <node ref="TP2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="PA7_16" pintype="passive"/>
+    </net>
+    <net code="25" name="/SPARE_PB3" class="Default">
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="PB3_4" pintype="passive"/>
+    </net>
+    <net code="26" name="/SWCLK" class="Default">
+      <node ref="J5" pin="2" pinfunction="SWCLK_2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="PA14/SWCLK_3" pintype="input"/>
+    </net>
+    <net code="27" name="/SWDIO" class="Default">
+      <node ref="J5" pin="4" pinfunction="SWDIO_4" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="PA13/SWDIO_2" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/UART_RX" class="Default">
+      <node ref="U1" pin="14" pinfunction="PA3/USART_RX_14" pintype="input"/>
+      <node ref="U3" pin="8" pinfunction="TXD_8" pintype="output"/>
+    </net>
+    <net code="29" name="/UART_TX" class="Default">
+      <node ref="U1" pin="13" pinfunction="PA2/USART_TX_13" pintype="output"/>
+      <node ref="U3" pin="7" pinfunction="RXD_7" pintype="input"/>
+    </net>
+    <net code="30" name="/VBAT" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="VBAT_1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+      <node ref="U2" pin="6" pinfunction="EN/ONE_SHOT_6" pintype="input"/>
+    </net>
+    <net code="31" name="/VBAT_ADC" class="Default">
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="PA4/ADC4_15" pintype="input"/>
+    </net>
+    <net code="32" name="/VSW" class="Default">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="VREF_4" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="VSW_2" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="VCC_20" pintype="power_in"/>
+      <node ref="U3" pin="15" pinfunction="VDD_(PS)_15" pintype="power_in"/>
+    </net>
+    <net code="33" name="unconnected-(J5-5V-Pad10)" class="Default">
+      <node ref="J5" pin="10" pinfunction="5V_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(J5-RX-Pad1)" class="Default">
+      <node ref="J5" pin="1" pinfunction="RX_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(J5-TDI-Pad7)" class="Default">
+      <node ref="J5" pin="7" pinfunction="TDI_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(J5-TDO-Pad5)" class="Default">
+      <node ref="J5" pin="5" pinfunction="TDO_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(J5-TX-Pad3)" class="Default">
+      <node ref="J5" pin="3" pinfunction="TX_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(U3-NC-Pad16)" class="Default">
+      <node ref="U3" pin="16" pinfunction="NC_16" pintype="no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(U3-NC-Pad17)" class="Default">
+      <node ref="U3" pin="17" pinfunction="NC_17" pintype="no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(U3-NC-Pad18)" class="Default">
+      <node ref="U3" pin="18" pinfunction="NC_18" pintype="no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(U3-SWCLK-Pad14)" class="Default">
+      <node ref="U3" pin="14" pinfunction="SWCLK_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(U3-SWDIO-Pad12)" class="Default">
+      <node ref="U3" pin="12" pinfunction="SWDIO_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(U3-VCC-Pad10)" class="Default">
+      <node ref="U3" pin="10" pinfunction="VCC_10" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>
